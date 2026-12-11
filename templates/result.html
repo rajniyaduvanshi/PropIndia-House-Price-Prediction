@@ -1,0 +1,62 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="card shadow-lg border-0 rounded-4 mx-auto text-center"
+         style="max-width: 650px;">
+
+        <div class="card-body p-5">
+
+            <i class="bi bi-check-circle-fill text-success"
+               style="font-size: 55px;"></i>
+
+            <h2 class="fw-bold text-primary mt-3">
+                House Price Prediction Result
+            </h2>
+
+            <p class="text-muted">
+                Estimated price of your property
+            </p>
+
+            <div class="bg-light rounded-4 p-4 my-4">
+                <h5 class="text-muted">Predicted House Price</h5>
+
+                <h1 class="fw-bold text-success">
+                    ₹ {{ predicted_price }} Lakhs
+                </h1>
+            </div>
+
+            <div class="text-start">
+                <h5 class="fw-bold mb-3">Property Details</h5>
+
+                <p><strong>State:</strong> {{ state }}</p>
+                <p><strong>City:</strong> {{ city }}</p>
+                <p><strong>Locality:</strong> {{ locality }}</p>
+                <p><strong>Area:</strong> {{ square_ft }} Sq. Ft.</p>
+                <p><strong>Property Type:</strong> {{ bhk }} {{ bhk_or_rk }}</p>
+            </div>
+
+            <a href="{% url 'area_dashboard' %}?state={{ state|urlencode }}&city={{ city|urlencode }}&locality={{ locality|urlencode }}"
+               class="btn btn-primary rounded-pill px-4 mt-3">
+                <i class="bi bi-bar-chart-fill me-2"></i>
+                View Area Dashboard
+            </a>
+            <a href="{% url 'explore' %}?state={{ state|urlencode }}&city={{ city|urlencode }}&locality={{ locality|urlencode }}"
+   class="btn btn-success mt-3">
+    Explore Properties Within My Budget
+</a>
+
+            <br>
+
+            <a href="{% url 'predict' %}"
+               class="btn btn-outline-primary rounded-pill px-4 mt-3">
+                Predict Another Property
+            </a>
+
+        </div>
+    </div>
+</div>
+
+{% endblock %}

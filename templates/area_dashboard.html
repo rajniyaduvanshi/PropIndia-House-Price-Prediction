@@ -1,0 +1,98 @@
+{% extends 'base.html' %}
+
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="text-center mb-4">
+        <h2 class="fw-bold" style="color:#6C4AB6;">
+            Area Property Dashboard
+        </h2>
+        <p class="text-muted">
+            {{ locality }}, {{ city }}, {{ state }}
+        </p>
+    </div>
+
+    {% if data_available %}
+
+    <div class="row g-4 mb-4">
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4">
+                <h6 class="text-muted">Total Properties</h6>
+                <h2 class="fw-bold" style="color:#6C4AB6;">
+                    {{ total_properties }}
+                </h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4">
+                <h6 class="text-muted">Average House Price</h6>
+                <h2 class="fw-bold text-success">
+                    ₹ {{ average_price }} Lakhs
+                </h2>
+            </div>
+        </div>
+
+        <div class="col-md-4">
+            <div class="card border-0 shadow-sm rounded-4 text-center p-4">
+                <h6 class="text-muted">Average BHK</h6>
+                <h2 class="fw-bold" style="color:#6C4AB6;">
+                    {{ average_bhk }}
+                </h2>
+            </div>
+        </div>
+
+    </div>
+
+    <div class="row g-4">
+
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 p-3">
+                {{ chart1|safe }}
+            </div>
+        </div>
+
+        <div class="col-md-6">
+            <div class="card border-0 shadow-sm rounded-4 p-3">
+                {{ chart2|safe }}
+            </div>
+        </div>
+
+        <div class="col-12">
+            <div class="card border-0 shadow-sm rounded-4 p-3">
+                {{ chart3|safe }}
+            </div>
+        </div>
+
+    </div>
+
+    {% else %}
+
+    <div class="card border-0 shadow-sm rounded-4 text-center p-5">
+        <i class="bi bi-bar-chart-line text-muted"
+           style="font-size:50px;"></i>
+
+        <h4 class="fw-bold mt-3">Data Not Available</h4>
+
+        <p class="text-muted">
+            Sorry, no property records were found for
+            {{ locality }}, {{ city }} in our dataset.
+        </p>
+
+    </div>
+
+    {% endif %}
+
+    <div class="text-center mt-4">
+        <a href="{% url 'predict' %}"
+           class="btn btn-outline-primary rounded-pill px-4">
+            Predict Another Property
+        </a>
+    </div>
+
+</div>
+
+{% endblock %}

@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Property Details | PropIndia</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            padding: 30px 15px;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+        }
+
+        .container {
+            max-width: 650px;
+            margin: 40px auto;
+            padding: 30px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.1);
+        }
+
+        h1 {
+            color: #173b63;
+        }
+
+        .price {
+            color: #16834a;
+            font-size: 28px;
+            font-weight: bold;
+        }
+
+        .detail {
+            padding: 14px;
+            margin: 12px 0;
+            background: #f4f6f9;
+            border-radius: 7px;
+        }
+
+        .btn {
+            display: inline-block;
+            margin-top: 20px;
+            padding: 12px 20px;
+            background: #173b63;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+        }
+
+        .btn:hover {
+            background: #245789;
+        }
+    </style>
+</head>
+
+<body>
+
+<div class="container">
+
+    {% if property %}
+
+        <h1>{{ property.name }}</h1>
+
+        <p class="price">{{ property.price }}</p>
+
+        <div class="detail">
+            <strong>Location:</strong> {{ property.city }}
+        </div>
+
+        <div class="detail">
+            <strong>Property Type:</strong> {{ property.type }}
+        </div>
+
+        <div class="detail">
+            <strong>BHK:</strong> {{ property.bhk }}
+        </div>
+
+        <div class="detail">
+            <strong>Area:</strong> {{ property.area }}
+        </div>
+
+        <div class="detail">
+            <strong>Budget:</strong> {{ property.budget }}
+        </div>
+
+        <a href="{% url 'explore' %}" class="btn">
+            Back to Explore Properties
+        </a>
+
+    {% else %}
+
+        <h2>Property Not Found</h2>
+
+        <a href="{% url 'explore' %}" class="btn">
+            Back to Explore
+        </a>
+
+    {% endif %}
+
+</div>
+
+</body>
+</html>

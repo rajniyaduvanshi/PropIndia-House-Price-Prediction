@@ -1,0 +1,133 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<style>
+.property-card {
+    border-radius: 12px;
+    transition: 0.2s;
+}
+
+.property-card:hover {
+    transform: translateY(-3px);
+}
+</style>
+
+<div class="container mt-5 mb-5">
+
+    <h2 class="text-center mb-2">Explore Properties</h2>
+
+    <p class="text-center text-muted mb-4">
+        Find properties according to your budget and location
+    </p>
+
+    <!-- Budget Filter -->
+
+    <div class="card shadow-sm p-4 mb-4">
+
+        <form method="GET" action="{% url 'explore' %}">
+
+            <input type="hidden" name="state" value="{{ state }}">
+            <input type="hidden" name="city" value="{{ city }}">
+            <input type="hidden" name="locality" value="{{ locality }}">
+
+            <h5 class="mb-3">Set Your Budget (in Lakhs)</h5>
+
+            <div class="row">
+
+                <div class="col-md-5 mb-3">
+                    <label class="form-label">Minimum Budget (₹ Lakhs)</label>
+                    <input type="number" name="min_budget"
+                           class="form-control" min="0" step="0.1"
+                           placeholder="Enter minimum budget"
+                           value="{{ min_budget }}">
+                </div>
+
+                <div class="col-md-5 mb-3">
+                    <label class="form-label">Maximum Budget (₹ Lakhs)</label>
+                    <input type="number" name="max_budget"
+                           class="form-control" min="0" step="0.1"
+                           placeholder="Enter maximum budget"
+                           value="{{ max_budget }}">
+                </div>
+
+                <div class="col-md-2 mb-3 d-flex align-items-end">
+                    <button type="submit" class="btn btn-primary w-100">
+                        Search
+                    </button>
+                </div>
+
+            </div>
+
+        </form>
+
+    </div>
+
+    <!-- Selected Location -->
+
+    <div class="mb-3">
+
+        <h5 class="text-primary">
+            Selected Location: {{ locality }}, {{ city }}, {{ state }}
+        </h5>
+
+        <p class="text-muted">
+            Matching Properties: {{ properties|length }}
+        </p>
+
+    </div>
+
+    <!-- Property Cards -->
+
+    <div class="row">
+
+        <div class="col-12">
+
+            <h4 class="mb-3">Available Properties</h4>
+
+            {% if properties %}
+
+                {% for property in properties %}
+
+                <div class="card shadow-sm mb-3 property-card">
+
+                    <div class="card-body">
+
+                        <h5>{{ property.bhk }} BHK Property</h5>
+
+                        <h4 class="text-primary">
+                            ₹{{ property.price|floatformat:2 }} Lakhs
+                        </h4>
+
+                        <p><strong>Area:</strong> {{ property.area }} sq.ft.</p>
+
+                        <p><strong>Configuration:</strong> {{ property.bhk_type }}</p>
+
+                        <p><strong>Address:</strong> {{ property.address }}</p>
+
+                        <p><strong>Posted By:</strong> {{ property.posted_by }}</p>
+
+                        <p class="mb-0"><strong>Status:</strong> {{ property.status }}</p>
+
+                    </div>
+
+                </div>
+
+                {% endfor %}
+
+            {% else %}
+
+                <div class="alert alert-warning text-center">
+                    No properties found in this budget and location.
+                    Please try another budget range.
+                </div>
+
+            {% endif %}
+
+        </div>
+
+    </div>
+
+</div>
+
+{% endblock %}

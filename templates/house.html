@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Housing Assistance | PropIndia</title>
+
+    <style>
+        * {
+            box-sizing: border-box;
+        }
+
+        body {
+            margin: 0;
+            font-family: Arial, sans-serif;
+            background: #f4f6f9;
+            color: #333;
+        }
+
+        header {
+            background: #173b63;
+            color: white;
+            text-align: center;
+            padding: 25px;
+        }
+
+        .container {
+            max-width: 1000px;
+            margin: 35px auto;
+            padding: 20px;
+        }
+
+        .scheme-card {
+            background: white;
+            padding: 25px;
+            margin-bottom: 25px;
+            border-radius: 10px;
+            box-shadow: 0 3px 12px rgba(0,0,0,0.08);
+        }
+
+        h2 {
+            color: #173b63;
+        }
+
+        li {
+            margin: 10px 0;
+        }
+
+        .btn {
+            display: inline-block;
+            padding: 11px 20px;
+            background: #173b63;
+            color: white;
+            text-decoration: none;
+            border-radius: 6px;
+            margin-top: 10px;
+        }
+
+        .btn:hover {
+            background: #245789;
+        }
+
+        .back {
+            text-align: center;
+            margin: 35px 0;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <h1>Housing Assistance</h1>
+    <p>Information about government housing schemes</p>
+</header>
+
+<div class="container">
+
+    <div class="scheme-card">
+
+        <h2>Pradhan Mantri Awas Yojana (PMAY)</h2>
+
+        <p>
+            Pradhan Mantri Awas Yojana is a government housing
+            initiative aimed at helping eligible families obtain
+            affordable housing.
+        </p>
+
+        <h3>Important Information</h3>
+
+        <ul>
+            <li>Designed for eligible beneficiaries.</li>
+            <li>Provides assistance under applicable scheme guidelines.</li>
+            <li>Eligibility and benefits depend on government rules.</li>
+        </ul>
+
+        <a href="https://pmaymis.gov.in/"
+           target="_blank" class="btn">
+            Visit Official Website
+        </a>
+
+    </div>
+
+    <div class="scheme-card">
+
+        <h2>Madhya Pradesh Housing Assistance</h2>
+
+        <p>
+            Residents can explore housing-related services and
+            government information through Madhya Pradesh's
+            official government portal.
+        </p>
+
+        <h3>Important Information</h3>
+
+        <ul>
+            <li>Check available housing-related schemes.</li>
+            <li>Review eligibility and required documents.</li>
+            <li>Refer to official government notifications for updates.</li>
+        </ul>
+
+        <a href="https://mp.gov.in/"
+           target="_blank" class="btn">
+            Visit MP Government Website
+        </a>
+
+    </div>
+
+    <div class="back">
+        <a href="{% url 'explore' %}" class="btn">
+            Back to Explore Properties
+        </a>
+    </div>
+
+</div>
+
+</body>
+</html>

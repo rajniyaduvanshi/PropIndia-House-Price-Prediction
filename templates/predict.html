@@ -1,0 +1,255 @@
+{% extends 'base.html' %}
+
+{% block content %}
+
+<div class="container py-5">
+
+    <div class="text-center mb-4">
+        <h2 class="fw-bold text-primary">House Price Prediction</h2>
+        <p class="text-muted">Enter your property details to estimate its price.</p>
+    </div>
+
+    <div class="card shadow border-0 rounded-4 mx-auto" style="max-width: 900px;">
+        <div class="card-body p-4 p-md-5">
+
+            {% if error_message %}
+                <div class="alert alert-danger">
+                    {{ error_message }}
+                </div>
+            {% endif %}
+
+            <form method="POST" action="{% url 'predict' %}">
+                {% csrf_token %}
+
+                <h5 class="fw-bold text-primary mb-3">Location Details</h5>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">State</label>
+                        <select name="state" id="state" class="form-select" required>
+                            <option value="">Select State</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">City</label>
+                        <select name="city" id="city" class="form-select" required disabled>
+                            <option value="">Select City</option>
+                        </select>
+                    </div>
+
+                    <div class="col-12">
+                        <label class="form-label fw-semibold">Locality / Area</label>
+                        <select name="locality" id="locality" class="form-select" required disabled>
+                            <option value="">Select Locality</option>
+                        </select>
+                    </div>
+
+                    <input type="hidden" name="latitude" id="latitude">
+                    <input type="hidden" name="longitude" id="longitude">
+
+                </div>
+
+                <hr class="my-4">
+
+                <h5 class="fw-bold text-primary mb-3">Property Details</h5>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Property Area (Sq. Ft.)</label>
+                        <input type="number" name="square_ft" class="form-control"
+                               min="1" step="0.01" placeholder="Example: 1200" required>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">BHK / RK</label>
+                        <select name="bhk_or_rk" class="form-select" required>
+                            <option value="">Select Type</option>
+                            <option value="BHK">BHK</option>
+                            <option value="RK">RK</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Number of Bedrooms</label>
+                        <select name="bhk" class="form-select" required>
+                            <option value="">Select Number</option>
+                            <option value="1">1</option>
+                            <option value="2">2</option>
+                            <option value="3">3</option>
+                            <option value="4">4</option>
+                            <option value="5">5</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Posted By</label>
+                        <select name="posted_by" class="form-select" required>
+                            <option value="">Select Posted By</option>
+                            <option value="Builder">Builder</option>
+                            <option value="Dealer">Dealer</option>
+                            <option value="Owner">Owner</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <hr class="my-4">
+
+                <h5 class="fw-bold text-primary mb-3">Additional Information</h5>
+
+                <div class="row g-3">
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">RERA Approved</label>
+                        <select name="rera" class="form-select" required>
+                            <option value="">Select Option</option>
+                            <option value="1">Yes</option>
+                            <option value="0">No</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Construction Status</label>
+                        <select name="under_construction" class="form-select" required>
+                            <option value="">Select Status</option>
+                            <option value="0">Ready to Move</option>
+                            <option value="1">Under Construction</option>
+                        </select>
+                    </div>
+
+                    <div class="col-md-6">
+                        <label class="form-label fw-semibold">Resale Property</label>
+                        <select name="resale" class="form-select" required>
+                            <option value="">Select Option</option>
+                            <option value="1">Yes</option>
+                            <option value="0">No</option>
+                        </select>
+                    </div>
+
+                </div>
+
+                <div class="text-center mt-5">
+                    <button type="submit" class="btn btn-primary btn-lg rounded-pill px-5">
+                        <i class="bi bi-calculator"></i>
+                        Predict House Price
+                    </button>
+                </div>
+
+            </form>
+
+        </div>
+    </div>
+</div>
+
+{{ locations|json_script:"location-data" }}
+
+<script>
+    const locations = JSON.parse(
+        document.getElementById('location-data').textContent
+    );
+
+    const stateSelect = document.getElementById('state');
+    const citySelect = document.getElementById('city');
+    const localitySelect = document.getElementById('locality');
+
+    const latitudeInput = document.getElementById('latitude');
+    const longitudeInput = document.getElementById('longitude');
+
+    function addOption(select, value, label) {
+        const option = document.createElement('option');
+        option.value = value;
+        option.textContent = label;
+        select.appendChild(option);
+    }
+
+    function resetSelect(select, label) {
+        select.innerHTML = '';
+        addOption(select, '', label);
+    }
+
+    // Load all available states
+    const states = [...new Set(
+        locations.map(item => item.state)
+    )].sort();
+
+    states.forEach(state => {
+        addOption(stateSelect, state, state);
+    });
+
+    // Load cities according to selected state
+    stateSelect.addEventListener('change', function () {
+
+        resetSelect(citySelect, 'Select City');
+        resetSelect(localitySelect, 'Select Locality');
+
+        citySelect.disabled = true;
+        localitySelect.disabled = true;
+
+        latitudeInput.value = '';
+        longitudeInput.value = '';
+
+        const cities = [...new Set(
+            locations
+                .filter(item => item.state === this.value)
+                .map(item => item.city)
+        )].sort();
+
+        cities.forEach(city => {
+            addOption(citySelect, city, city);
+        });
+
+        citySelect.disabled = cities.length === 0;
+    });
+
+    // Load localities according to selected city
+    citySelect.addEventListener('change', function () {
+
+        resetSelect(localitySelect, 'Select Locality');
+
+        localitySelect.disabled = true;
+
+        latitudeInput.value = '';
+        longitudeInput.value = '';
+
+        const areas = locations.filter(item =>
+            item.state === stateSelect.value &&
+            item.city === this.value
+        );
+
+        const uniqueAreas = [
+            ...new Map(
+                areas.map(area => [area.locality, area])
+            ).values()
+        ].sort((a, b) => a.locality.localeCompare(b.locality));
+
+        uniqueAreas.forEach(area => {
+            addOption(
+                localitySelect,
+                area.locality,
+                area.locality
+            );
+        });
+
+        localitySelect.disabled = uniqueAreas.length === 0;
+    });
+
+    // Automatically fill latitude and longitude
+    localitySelect.addEventListener('change', function () {
+
+        const selectedArea = locations.find(item =>
+            item.state === stateSelect.value &&
+            item.city === citySelect.value &&
+            item.locality === this.value
+        );
+
+        if (selectedArea) {
+            latitudeInput.value = selectedArea.latitude;
+            longitudeInput.value = selectedArea.longitude;
+        }
+    });
+</script>
+
+{% endblock %}

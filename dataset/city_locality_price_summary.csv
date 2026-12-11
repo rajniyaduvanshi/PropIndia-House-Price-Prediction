@@ -1,0 +1,192 @@
+CITY,LOCALITY,RECORDS,MIN_PRICE,MAX_PRICE,AVG_PRICE
+Bhopal,Katara Hills,28,15.4,41.0,25.72142857142857
+Bhopal,Hoshangabad Road,15,10.9,84.0,32.64666666666667
+Bhopal,Kolar Road,13,11.0,59.8,30.853846153846156
+Bhopal,Bawadia Kalan,11,17.4,100.0,51.95454545454545
+Bhopal,Ayodhya Bypass,8,16.0,95.0,39.375
+Bhopal,Gulmohar Colony,8,13.0,35.0,21.5875
+Bhopal,Arera Colony,6,12.0,40.0,28.75
+Bhopal,Bagmugaliya,6,17.0,75.0,42.666666666666664
+Bhopal,Mahawadiya,6,17.0,22.0,19.416666666666668
+Bhopal,Awadhpuri,5,13.0,31.0,24.7
+Bhopal,Banjari,5,15.0,56.0,28.8
+Bhopal,Misrod,5,19.0,25.0,21.9
+Bhopal,Saket Nagar,5,20.0,40.0,27.8
+Bhopal,Salaiya,5,15.5,32.0,23.7
+Bhopal,Jatkhedi,4,27.0,35.0,30.5
+Bhopal,Khajuri Kalan,4,13.0,33.0,19.625
+Bhopal,MP Nagar,4,81.0,120.0,92.5
+Bhopal,Shahjahanabad,4,13.0,27.0,19.625
+Bhopal,Ashoka Garden,3,22.0,35.0,26.333333333333332
+Bhopal,Idgah Hills,3,14.5,37.0,25.5
+Bhopal,Lalghati,3,26.0,67.0,44.333333333333336
+Bhopal,Punjabi Bagh,3,22.0,27.0,23.666666666666668
+Bhopal,Rajharsh Colony,3,17.5,29.7,23.733333333333334
+Bhopal,Shirdipuram,3,25.0,48.5,34.5
+Bhopal,Indus Towne,2,14.5,23.0,18.75
+Bhopal,Nayapura,2,24.5,41.0,32.75
+Bhopal,Patel Nagar,2,25.5,32.5,29.0
+Bhopal,Rachna Nagar,2,20.0,22.0,21.0
+Bhopal,Sarvdharm Colony,2,25.0,26.0,25.5
+Bhopal,Vijay Nagar,2,26.0,38.0,32.0
+Bhopal,Airport Road,1,45.0,45.0,45.0
+Bhopal,Arera Hills,1,110.0,110.0,110.0
+Bhopal,BHAIROPUR,1,36.0,36.0,36.0
+Bhopal,Bagsewaniya,1,34.9,34.9,34.9
+Bhopal,Bairagarh Chichali,1,22.0,22.0,22.0
+Bhopal,Barkhera Pathani,1,50.0,50.0,50.0
+Bhopal,Bawaria Kalan,1,42.0,42.0,42.0
+Bhopal,Borda,1,17.0,17.0,17.0
+Bhopal,Bypass Road,1,45.0,45.0,45.0
+Bhopal,Choubdarpura Talliya,1,28.0,28.0,28.0
+Bhopal,Chunabhaati,1,38.0,38.0,38.0
+Bhopal,Danish Kunj,1,24.0,24.0,24.0
+Bhopal,Danish Kunj Kolar Bawadia Road,1,24.5,24.5,24.5
+Bhopal,Devlok Colony,1,25.0,25.0,25.0
+Bhopal,GOVINDGARDEN,1,25.0,25.0,25.0
+Bhopal,Gandhinagar,1,18.0,18.0,18.0
+Bhopal,Gehun Kheda,1,25.0,25.0,25.0
+Bhopal,Halalpura,1,16.0,16.0,16.0
+Bhopal,Harshwardhan Nagar,1,42.0,42.0,42.0
+Bhopal,Ibrahimpura,1,25.0,25.0,25.0
+Bhopal,Jawahar Chowk,1,38.0,38.0,38.0
+Bhopal,Kamla Nagar,1,65.0,65.0,65.0
+Bhopal,Kohefiza,1,28.0,28.0,28.0
+Bhopal,Kolar Near D Mart Main Road,1,25.0,25.0,25.0
+Bhopal,Lala Lajpat Colony,1,25.0,25.0,25.0
+Bhopal,Malhotra college,1,15.0,15.0,15.0
+Bhopal,Mandideep,1,13.0,13.0,13.0
+Bhopal,Nishatpura,1,18.0,18.0,18.0
+Bhopal,Old Subhash Nagar,1,35.0,35.0,35.0
+Bhopal,Pallavi Nagar,1,120.0,120.0,120.0
+Bhopal,Peer Gate Area,1,35.0,35.0,35.0
+Bhopal,Professors Colony,1,81.0,81.0,81.0
+Bhopal,Rajved Colony,1,18.0,18.0,18.0
+Bhopal,Rasla Khedi,1,30.0,30.0,30.0
+Bhopal,Royal Market,1,26.0,26.0,26.0
+Bhopal,Samardha,1,31.0,31.0,31.0
+Bhopal,Sanjeev Nagar,1,32.0,32.0,32.0
+Bhopal,Sector-C Indrapuri,1,11.0,11.0,11.0
+Bhopal,Shaheed Nagar,1,30.5,30.5,30.5
+Bhopal,Shahpura,1,80.0,80.0,80.0
+Bhopal,Shanshah Garden,1,18.0,18.0,18.0
+Bhopal,Sonagiri,1,10.2,10.2,10.2
+Bhopal,TT Nagar,1,28.0,28.0,28.0
+Bhopal,Teela Jamalpura,1,29.0,29.0,29.0
+Bhopal,mrinal residency,1,75.0,75.0,75.0
+Bhopal,tallaiya,1,30.0,30.0,30.0
+Indore,Nipania,34,16.3,210.0,59.325294117647054
+Indore,Bicholi Mardana,28,12.0,200.0,52.56785714285714
+Indore,Mahalakshmi Nagar,16,17.3,66.9,35.13125
+Indore,Vijay Nagar,13,11.0,200.0,53.599999999999994
+Indore,Talawali Chanda,12,11.5,40.0,27.075
+Indore,Kanadia Road,7,11.0,44.2,21.814285714285713
+Indore,Super Corridor,7,12.5,82.8,31.344285714285714
+Indore,AB Bypass Road,6,5.2,62.0,35.78333333333333
+Indore,AB Road indore,6,21.0,76.1,49.5
+Indore,Piplya Kumar,6,52.0,79.0,62.96666666666667
+Indore,Annapurna Main Road,5,22.5,100.0,61.64
+Indore,Bicholi Hapsi,5,20.0,70.8,45.480000000000004
+Indore,Dewas Naka(Panchvati),5,7.5,24.0,15.540000000000001
+Indore,Khajrana,5,25.0,85.1,52.17999999999999
+Indore,Pipaliyahana,5,18.2,87.6,42.36
+Indore,Rau,5,15.0,38.0,21.4
+Indore,Manorama Ganj,4,31.5,250.0,107.875
+Indore,Niranjanpur,4,28.0,46.5,35.25
+Indore,Jakhiya,3,11.6,21.3,15.133333333333333
+Indore,Manavta Nagar,3,16.0,28.0,20.666666666666668
+Indore,New Palasia,3,40.0,150.0,110.0
+Indore,Rajendra Nagar,3,12.9,44.9,30.433333333333334
+Indore,Ring Road,3,29.9,43.5,37.06666666666666
+Indore,Shri Nagar,3,45.0,65.0,51.666666666666664
+Indore,Sukliya,3,15.7,28.0,23.400000000000002
+Indore,Tulsi Nagar,3,58.0,110.0,82.63333333333334
+Indore,Vaishali Nagar,3,13.0,34.1,24.03333333333333
+Indore,Alok Nagar,2,14.5,22.0,18.25
+Indore,Anoop Nagar,2,24.0,40.0,32.0
+Indore,Bijalpur,2,36.9,50.0,43.45
+Indore,Chhota Bangarda,2,21.0,40.0,30.5
+Indore,Khandwa Road,2,39.0,42.0,40.5
+Indore,Limbodi,2,26.9,30.0,28.45
+Indore,MR 10,2,18.0,28.0,23.0
+Indore,Mig Colony,2,20.0,70.0,45.0
+Indore,Navlakha,2,28.0,30.0,29.0
+Indore,Old Palasia,2,26.0,30.0,28.0
+Indore,Palsikar Colony,2,35.0,35.0,35.0
+Indore,Pragati Vihar,2,12.0,19.5,15.75
+Indore,Race Course Road,2,200.0,250.0,225.0
+Indore,Scheme No 103,2,38.0,65.8,51.9
+Indore,Scheme No 136 Indore,2,29.0,34.0,31.5
+Indore,Scheme No. 114 Indore,2,26.5,28.0,27.25
+Indore,Shalimar Township,2,48.0,85.0,66.5
+Indore,Sudama Nagar,2,45.0,110.0,77.5
+Indore,",Manoramaganj",1,150.0,150.0,150.0
+Indore,ATLANTIS CITY,1,45.9,45.9,45.9
+Indore,Airport Road,1,23.0,23.0,23.0
+Indore,Annapurna Nagar,1,62.4,62.4,62.4
+Indore,Baikunthdham Colony,1,58.0,58.0,58.0
+Indore,Bangali Square,1,18.8,18.8,18.8
+Indore,Behind MIG Police Station,1,18.0,18.0,18.0
+Indore,Bengali Square,1,23.5,23.5,23.5
+Indore,Bhangarh,1,28.0,28.0,28.0
+Indore,Bhawrasla,1,24.0,24.0,24.0
+Indore,Brijeshwari Annexe,1,55.0,55.0,55.0
+Indore,Chandralok Colony,1,61.0,61.0,61.0
+Indore,Devguradia,1,14.8,14.8,14.8
+Indore,Ganeshpuri Colony,1,38.0,38.0,38.0
+Indore,HIlink City,1,40.0,40.0,40.0
+Indore,Ida Scheme No-140,1,33.0,33.0,33.0
+Indore,Indore,1,16.0,16.0,16.0
+Indore,Indore Bypass Road,1,17.5,17.5,17.5
+Indore,Jati Colony,1,13.0,13.0,13.0
+Indore,KELOAD HALA,1,57.5,57.5,57.5
+Indore,Khatiwala Tank,1,50.0,50.0,50.0
+Indore,Krishi Mandi,1,27.0,27.0,27.0
+Indore,LASUDIYA,1,21.0,21.0,21.0
+Indore,Labham Residency Piplayahan Agarwal Public School,1,26.0,26.0,26.0
+Indore,M.G. Road,1,170.0,170.0,170.0
+Indore,MR 11,1,23.5,23.5,23.5
+Indore,Manu Shree Nagar,1,28.0,28.0,28.0
+Indore,Mayakhedi,1,30.0,30.0,30.0
+Indore,Mhow,1,6.5,6.5,6.5
+Indore,Morod,1,26.0,26.0,26.0
+Indore,Morya Executive Kanadia Road,1,15.0,15.0,15.0
+Indore,Mundla Nayta,1,27.0,27.0,27.0
+Indore,Near Arbindo Hospital,1,27.0,27.0,27.0
+Indore,"Near Arbindo Hospital Opposite London Villa,",1,24.5,24.5,24.5
+Indore,New Rani Bagh,1,19.0,19.0,19.0
+Indore,Nihalpur Mundi,1,25.0,25.0,25.0
+Indore,Omvihar Colony,1,15.0,15.0,15.0
+Indore,Padmavati Colony,1,19.0,19.0,19.0
+Indore,Palda,1,18.5,18.5,18.5
+Indore,Panda,1,17.0,17.0,17.0
+Indore,Prabhu Nagar,1,41.4,41.4,41.4
+Indore,Pragati Nagar,1,16.5,16.5,16.5
+Indore,Pulak City,1,15.0,15.0,15.0
+Indore,Rau Pitampur Road,1,15.0,15.0,15.0
+Indore,Rau Road,1,27.0,27.0,27.0
+Indore,SARVA SAMPANNA NAGAR,1,16.5,16.5,16.5
+Indore,Saket Nagar,1,115.0,115.0,115.0
+Indore,Sampat Hills Bicholi Mardana,1,12.5,12.5,12.5
+Indore,Scheme No. 140 Indore,1,120.0,120.0,120.0
+Indore,Scheme No. 54 Indore,1,40.5,40.5,40.5
+Indore,Shalimar Palms Pipliyahana,1,61.0,61.0,61.0
+Indore,Shri Nagar Extension,1,25.0,25.0,25.0
+Indore,Silicone City,1,26.0,26.0,26.0
+Indore,Sneh Nagar,1,32.0,32.0,32.0
+Indore,South Tukoganj,1,50.0,50.0,50.0
+Indore,Sunder shree apt 201 62 r sector mahalaxminagar,1,22.0,22.0,22.0
+Indore,Surya Mandir,1,19.0,19.0,19.0
+Indore,Tejaji Nagar,1,18.0,18.0,18.0
+Indore,Tejpur Gadbadi,1,91.8,91.8,91.8
+Indore,Tilak Nagar,1,41.0,41.0,41.0
+Indore,Tukoganj,1,86.0,86.0,86.0
+Indore,Ujjain Road,1,15.0,15.0,15.0
+Indore,Vaibhav Nagar Extension,1,12.0,12.0,12.0
+Indore,Vandana Nagar,1,21.5,21.5,21.5
+Indore,Y n road,1,40.0,40.0,40.0
+Indore,pardeshipura,1,22.0,22.0,22.0
+Indore,shri nagar nx,1,32.0,32.0,32.0
+Indore,silicon city,1,20.5,20.5,20.5
+Indore,sudarshan nagar,1,37.0,37.0,37.0
+Indore,swastik nagar,1,25.0,25.0,25.0
